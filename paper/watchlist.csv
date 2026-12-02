@@ -1,3 +1,34 @@
 # Tickers for paper/latest_closes.csv (paper only). One per line under the header. Edit by hand.
 # ticker = LSE TIDM, e.g. HDD. unit = GBX (pence, default for shares) or GBP (ETFs, benchmarks).
+# Open Track B paper trades as of 30 Oct 2026: GNC, VTU, BOOM, XPP, ATG, ELM. Brief watchlist: EVPL, AVON, CHG, CHRT, QQ., TSTL.
+# Added 19 Nov 2026 (morning brief request): IWG, PTEC (open Track B); TEP (Track C control); AJB, VIC, NCC, IHP (Track C candidates/control).
 ticker,unit
+GNC,GBX
+VTU,GBX
+BOOM,GBX
+XPP,GBX
+ATG,GBX
+ELM,GBX
+EVPL,GBX
+AVON,GBX
+CHG,GBX
+CHRT,GBX
+QQ.,GBX
+TSTL,GBX
+IWG,GBX
+PTEC,GBX
+TEP,GBX
+AJB,GBX
+VIC,GBX
+NCC,GBX
+IHP,GBX
+DRX,GBX
+ROSE,GBX
+HFD,GBX
+HILS,GBX
+CURY,GBX
+HSP,GBX
+PNN,GBX
+SN.,GBX
+RR.,GBX
+BP.,GBX

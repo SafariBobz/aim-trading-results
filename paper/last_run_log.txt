@@ -1,1 +1,20 @@
-Month-end 2026-10-30 already processed - nothing to do.
+# Paper trading run - month-end 2026-11-30
+
+Data runs to 2026-12-01. Run date 2026-12-02.
+
+
+## AIM: valued (no rebalance this month)
+
+
+Portfolio GBP 8,711.54 vs VWRP (global tracker, the baseline to beat) GBP 9,639.26 and AIM average (all eligible, equal weight) GBP 9,136.08; all started at GBP 10,000.
+Month: portfolio -7.49%, VWRP -0.47%, AIM average -5.91%.
+- Warning: GHH: no price history - held at last value
+
+## FTSE250: valued (no rebalance this month)
+
+
+Portfolio GBP 9,088.52 vs VWRP (global tracker, the baseline to beat) GBP 9,639.26 and FTSE250 average (all eligible, equal weight) GBP 9,856.26; all started at GBP 10,000.
+Month: portfolio -2.86%, VWRP -0.47%, FTSE250 average -1.58%.
+- Warning: SNR: no price history - held at last value
+
+Saved: ./paper/report_2026-11-30.md
